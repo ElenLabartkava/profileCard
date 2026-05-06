@@ -1,0 +1,80 @@
+:root {
+  --main-color: hsl(185, 75%, 39%);
+  --maintext-color: hsl(229, 23%, 23%);
+  --secondarytext-color: hsl(227, 10%, 46%);
+  --card-color: hsl(225, 10%, 92%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--main-color);
+  display: flex;
+  align-items: center;
+  background-image:
+    url(./images/bg-pattern-top.svg), url(./images/bg-pattern-bottom.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    right 45vw bottom 25vh,
+    left 45vw top 44vh;
+}
+
+.container {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wrapper {
+  max-width: 420px;
+  background-color: var(--card-color);
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 1rem;
+}
+
+.content img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin-top: -50px;
+  margin-bottom: 20px;
+}
+
+.content h2 {
+  color: var(--maintext-color);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.container h2 span {
+  color: var(--secondarytext-color);
+  font-weight: 400;
+}
+
+.content p {
+  color: var(--secondarytext-color);
+  font-size: 13px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid hsl(227, 10%, 46%, 0.2);
+  padding: 30px 50px;
+  margin-top: 30px;
+}
+
+.footer p.num {
+  font-size: 18px;
+  color: var(--maintext-color);
+
+  font-weight: 700;
+  margin-bottom: 5px;
+}
